@@ -135,6 +135,3 @@ In accordance with IEEE guidelines, AI assistance (OpenAI ChatGPT) was used to h
 ---
 
 
-## License
-
-Documentation and reproduction scripts in this repository are released under the **MIT License** (update if you prefer a different license). Third-party MRI panels remain under **CC BY 4.0**.
