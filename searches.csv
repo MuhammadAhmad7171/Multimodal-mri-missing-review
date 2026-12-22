@@ -1,0 +1,47 @@
+date,query,added_reference_key,record
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov PI-CAI prostate MRI Saha international paired study 2024,p0,https://pubmed.ncbi.nlm.nih.gov/38876123/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov PRIME biparametric multiparametric MRI prostate diagnosis trial,p1,https://pubmed.ncbi.nlm.nih.gov/40928788/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov PROMIS diagnostic accuracy multiparametric MRI Ahmed,p2,https://pubmed.ncbi.nlm.nih.gov/28110982/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov PRECISION MRI targeted standard biopsy Kasivisvanathan,p3,https://pubmed.ncbi.nlm.nih.gov/39232979/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov PI-RADS version 2.1 update Turkbey,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov I-SPY 1 MRI response neoadjuvant Hylton tumor volume ACRIN 6657,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov I-SPY 2 MRI multi feature prediction complete response Li breast,p6,https://pubmed.ncbi.nlm.nih.gov/33298938/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov Breast MRI Duke breast cancer MRI dataset Saha 922 radiogenomic,p7,https://pubmed.ncbi.nlm.nih.gov/30033447/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov ADNI Alzheimer disease neuroimaging initiative MRI methods Jack 2008,p8,https://pubmed.ncbi.nlm.nih.gov/18302232/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov OASIS-3 longitudinal neuroimaging data dementia LaMontagne,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov multimodal classification Alzheimer MRI PET Zhang Shen 2011,p10,https://pubmed.ncbi.nlm.nih.gov/21236349/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov deep learning multimodal neuroimaging Alzheimer missing data Suk latent,p11,https://pubmed.ncbi.nlm.nih.gov/30908241/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov BraTS 2021 benchmark glioma dataset RSNA MRI segmentation,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov UCSF PDGM glioma MRI dataset presurgical,p13,https://pubmed.ncbi.nlm.nih.gov/40184682/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov UPenn GBM imaging genomics glioblastoma MRI Bakas dataset,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov BraTS Africa MRI glioma dataset segmentation,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov BraTS pediatric glioma dataset segmentation MRI,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov ReMIND multimodal intraoperative MRI dataset,p17,https://pubmed.ncbi.nlm.nih.gov/38744868/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov fastMRI dataset knee MRI Knoll,p18,https://pubmed.ncbi.nlm.nih.gov/32076662/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov Medical Segmentation Decathlon Antonelli,p19,https://pubmed.ncbi.nlm.nih.gov/35840566/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov CLAIM 2024 update checklist artificial intelligence,p20,https://pubmed.ncbi.nlm.nih.gov/38809149/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov TRIPOD+AI prediction models Collins,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov DECIDE-AI early clinical evaluation guideline,p22,https://pubmed.ncbi.nlm.nih.gov/35585198/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov CONSORT-AI guidelines clinical trials Liu,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov STARD AI diagnostic accuracy guideline,p24,https://pubmed.ncbi.nlm.nih.gov/40954311/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov Metrics reloaded image analysis Maier Hein,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov Understanding metric related pitfalls image analysis Reinke,p26,https://pubmed.ncbi.nlm.nih.gov/38347140/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov cross validation failure small sample Varoquaux,p27,https://pubmed.ncbi.nlm.nih.gov/28655633/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov data leakage machine learning neuroimaging predictive models Rosenblatt,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov hidden stratification medical imaging Oakden Rayner,p29,https://pubmed.ncbi.nlm.nih.gov/33196064/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov shortcut learning radiological diagnosis medical imaging confounders,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov ComBat harmonization cortical thickness Fortin,p31,https://pubmed.ncbi.nlm.nih.gov/29155184/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov MRI intensity standardization brain tumor segmentation normalization impact,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov domain generalization medical image analysis survey,p33,https://pubmed.ncbi.nlm.nih.gov/34606445/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov brain tumor segmentation missing modalities systematic review MRI deep learning,,
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov deep learning missing modalities brain tumor segmentation modality dropout robustness clinical,p35,https://pubmed.ncbi.nlm.nih.gov/33830924/
+2026-12-21,site:pubmed.ncbi.nlm.nih.gov missing modality synthesis glioma MRI deep learning multicenter segmentation,p36,https://pubmed.ncbi.nlm.nih.gov/37327094/
+2026-12-21,"""Metrics reloaded"" 10.1038/s41592-023-02151-z",p40,https://doi.org/10.1038/s41592-023-02151-z
+2026-12-21,TRIPOD+AI 10.1136/bmj-2023-078378,p41,https://doi.org/10.1136/bmj-2023-078378
+2026-12-21,CONSORT AI Liu 10.1038/s41591-020-1034-x,p42,https://doi.org/10.1038/s41591-020-1034-x
+2026-12-21,UPenn GBM Bakas 35906241 10.1038,p43,https://doi.org/10.1038/s41597-022-01560-7
+2026-12-21,MRI Brain tumor segmentation DeepMedic Kamnitsas efficient multi scale 3D CNN 2017,,
+2026-12-21,glioma segmentation brain tumor deep neural networks Havaei 2017,p45,https://doi.org/10.1016/j.media.2016.05.004
+2026-12-21,Ronneberger U-Net biomedical image segmentation 2015 Springer,p46,https://arxiv.org/abs/1505.04597
+2026-12-21,3D U-Net learning dense volumetric segmentation Cicek 2016 Springer,p47,https://arxiv.org/abs/1606.06650
+2026-12-21,FUTURE glioma missing modalities U-HVED Dorent hetero modal variational encoder decoder,p48,https://arxiv.org/abs/1907.11150
