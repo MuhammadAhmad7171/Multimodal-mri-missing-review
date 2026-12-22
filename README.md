@@ -38,12 +38,12 @@ mri-missing-sequences-audit/
 │   ├── sources.csv              # 103-record background inventory and role tags
 │   ├── citations.csv            # Mapping of citation keys to 93 manuscript references
 │   ├── sequence_scores.csv      # 54 extracted regional Dice means (ET, TC, WT)
-│   ├── dice.csv                 # 15-subset mmFormer Dice extraction (BraTS 2018)
+│   ├── dice.csv                 # 15-subset mmFormer Dice extraction
 │   ├── clinical_cases.csv       # Summary estimates for PRIME and I-SPY 2
 │   ├── contrasts.py             # Computes 36 Dice differences & verifies mmFormer overlap
 │   ├── rows.tex                 # Generated LaTeX rows for Table IV
 │   └── plot.py                  # Rebuilds Fig. 7 (loss.pdf) from sequence_scores.csv
-└── figures/                     # Optional: place the IEEE figure pack PDFs/PNGs here
+└── figures/                     
     ├── fig1_ieee_architecture.pdf
     ├── fig2_mri_contrasts_and_targets.pdf
     ├── fig3_fusion_taxonomy.pdf
