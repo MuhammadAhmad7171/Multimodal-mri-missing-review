@@ -130,7 +130,7 @@ Licensed under **Creative Commons Attribution 4.0 (CC BY 4.0)**.
 
 ## AI-Assistance Disclosure
 
-In accordance with IEEE guidelines, AI assistance (OpenAI ChatGPT) was used to help draft and edit portions of the manuscript text, format references, organize supplementary documentation, and generate Python scripts for the comparison tables and vector figures. All extracted values and code outputs were checked against the published source tables, and the author takes full responsibility for the accuracy, originality, and interpretation of the work.
+In accordance with IEEE guidelines, AI assistance (Rykhet AI) was used to help draft and edit portions of the manuscript text, format references, organize supplementary documentation, and generate Python scripts for the comparison tables and vector figures. All extracted values and code outputs were checked against the published source tables, and the author takes full responsibility for the accuracy, originality, and interpretation of the work.
 
 ---
 
