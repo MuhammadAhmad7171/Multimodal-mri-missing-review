@@ -1,4 +1,0 @@
-key,study,source,endpoint,analysis_n,comparison,estimate_A,estimate_B,uncertainty
-p1,PRIME,https://pubmed.ncbi.nlm.nih.gov/40928788/,clinically significant prostate cancer detection,490,biparametric versus multiparametric,143/490,145/490,Reported difference -0.4 percentage points (95% CI -1.2 to 0.4)
-p6,I-SPY 2,https://pubmed.ncbi.nlm.nih.gov/33298938/,pathologic complete response AUC,384,combined versus strongest individual feature,0.81,0.79,95% CIs 0.76 to 0.86 and 0.73 to 0.85
-p6,I-SPY 2 HR-positive HER2-negative,https://pubmed.ncbi.nlm.nih.gov/33298938/,pathologic complete response AUC,subgroup,combined versus strongest individual feature,0.83,0.73,95% CIs 0.77 to 0.92 and 0.63 to 0.84
